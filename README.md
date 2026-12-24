@@ -1,4 +1,4 @@
-# Hi, I'm Rod 👋
+# Hi, I'm Rod
 
 **Infrastructure Solutions Architect** in Vancouver, Canada.
 
@@ -35,7 +35,7 @@ Building native apps for Mac, Windows and iOS.
 - **[github.com/WindowsAdmins](https://github.com/windowsadmins)** — Open-source software projects for Windows Admins:
   - **[cimian](https://github.com/windowsadmins/cimian)** — Cimian is a managed software deployment system for MSI(X), EXE, NUPKG, and PWSH scripts for Windows.
   - **[cimian-pkg](https://github.com/windowsadmins/cimian-pkg)** — Build packages with payloads and scripts to deploy to Windows.
-  - **[cimian-admin](https://github.com/windowsadmins/cimian-admin)** — Windows app for managing Cimian software deployment repositories.
+  - **[cimian-studio](https://github.com/windowsadmins/cimian-studio)** — Windows app for managing Cimian software deployment repositories.
   - **[sbin-installer](https://github.com/windowsadmins/sbin-installer)** — A deterministic package installer for Windows, inspired by the elegant simplicity of /usr/sbin/installer.
   - **[csharpdialog](https://github.com/windowsadmins/csharpdialog)** — Create user-notifications on Windows.
   - **[crypt-escrow](https://github.com/windowsadmins/crypt-escrow)** — BitLocker recovery key escrow to Crypt Server with key rotation support.
@@ -44,7 +44,7 @@ Building native apps for Mac, Windows and iOS.
 
 - **[Munki GitOps](https://github.com/rodchristiansen/munki-gitops)** — samples + patterns for running Munki under a CI/CD + GitOps model  
 
-- **[Profiles](https://github.com/rodchristiansen/Profiles)** — a library of production macOS `.mobileconfig` profiles  
+- **[mobileconfig-profiles](https://github.com/rodchristiansen/mobileconfig-profiles)** — a library of production macOS `.mobileconfig` profiles  
 
 - **[airname](https://github.com/rodchristiansen/airname)** — lightweight macOS menu bar app that displays your computer's name for AirDrop
 
